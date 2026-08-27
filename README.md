@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Sikai Cheng 👋</h1>
 
 <p align="center">
-  Master's student at the School of Artificial Intelligence, Shanghai Jiao Tong University
+  Master's student at the School of Computer Science, Shanghai Jiao Tong University
 </p>
 
 ## About me
